@@ -1,0 +1,116 @@
+{
+  "_howToUpdate": "Edit this file, then run `npm run resume`. It regenerates resume.html, the PDF and the DOCX, and copies the PDF and DOCX into public/ for the website download button. Leave a field as an empty string to hide it.",
+  "name": "Rhedjhie S. Calma",
+  "title": "Creative Technologist: AI Content & Web Development",
+  "contact": {
+    "location": "Pampanga, Philippines",
+    "phone": "+63 919 355 7792",
+    "email": "rhedjhiecalma33@gmail.com",
+    "linkedin": "linkedin.com/in/rhedjhie-calma-8510743b9",
+    "github": "github.com/redstar122",
+    "portfolio": "",
+    "onlinejobs": "onlinejobs.ph/jobseekers/info/4874093"
+  },
+  "summary": "Creative technologist and BSIT student specializing in Web and Mobile Development. Six months of part-time remote experience producing AI-assisted short-form video, UGC-style ads and character-driven content, from prompting and generation through voice, editing and captions. Also builds software: Django and React applications with hand-written data structures and automated tests. Holds three Certiport IT Specialist certifications. Detail-oriented, quick to learn new tools, and committed to finishing work properly.",
+  "experience": [
+    {
+      "role": "AI Content Creator & Video Editor",
+      "org": "Remote Client (via OnlineJobs.ph)",
+      "meta": "Part-time, Remote",
+      "dates": "Jun 2026 – Present",
+      "bullets": [
+        "Produce vertical (9:16) short-form videos for health and wellness social channels: hook-driven reels, UGC-style ads, and reaction and split-screen formats.",
+        "Generate scenes and recurring AI characters with Google Flow (Veo) and Nano Banana, keeping faces, settings and style consistent.",
+        "Edit in CapCut with ElevenLabs voice: pacing, cuts, B-roll, animated captions and on-screen text built for mobile.",
+        "Delivered videos published on the client's Instagram and Facebook channels."
+      ]
+    },
+    {
+      "role": "Office Assistant (Senior High School Internship)",
+      "org": "Municipality of Guagua, Pampanga",
+      "meta": "",
+      "dates": "2022",
+      "bullets": [
+        "Organized and encoded municipal records in Microsoft Excel, double-checking entries for accuracy.",
+        "Prepared formula-based summaries to support departmental reporting.",
+        "Supported daily office work, including digital filing and basic troubleshooting of office software."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Sari-Sari Store POS & Inventory System",
+      "meta": "Team academic project (DSA)",
+      "stack": "React · Vite · JavaScript · Tailwind CSS",
+      "bullets": [
+        "Browser-based POS and inventory app for small Filipino neighborhood stores: barcode checkout, receipts, sales history and low-stock alerts.",
+        "Three data structures written from scratch: a hash table (chaining, resize at 0.75 load) for O(1) barcode lookup, a min-heap with a position map for O(log n) stock updates, and a linked-list stack for undo.",
+        "Covered by 35 unit tests and 24 documented functional test cases; a live “DSA Inspector” page visualizes each structure."
+      ]
+    },
+    {
+      "name": "LabLend: IT Laboratory Equipment Borrowing System",
+      "meta": "Team academic project",
+      "stack": "Python · Django · SQLite · Bootstrap · JS",
+      "bullets": [
+        "Django web app that replaces paper borrowing logs: equipment and borrowing records, automatic status updates and overdue detection.",
+        "Staff-only access through a custom decorator; JSON API with status filtering and clear 401/403 responses; live search using the Fetch API.",
+        "Covered by 28 automated Django tests, plus Selenium IDE and Postman test scenarios."
+      ]
+    },
+    {
+      "name": "PawHealth: Pet Vaccination Tracker",
+      "meta": "Academic project",
+      "stack": "Python · Tkinter · CSV",
+      "bullets": [
+        "Desktop app for tracking pets, vaccinations and vet appointments, with admin and owner roles, SHA-256 password hashing and a 30-day view."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Information Technology, Major in Web and Mobile Development",
+      "school": "University of the Assumption, San Fernando, Pampanga",
+      "dates": "2023 – Present"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Information Technology Specialist – Databases",
+      "issuer": "Certiport (Pearson)",
+      "date": "Dec 2026"
+    },
+    {
+      "name": "Information Technology Specialist – Python",
+      "issuer": "Certiport (Pearson)",
+      "date": "May 2026"
+    },
+    {
+      "name": "Information Technology Specialist – Cybersecurity",
+      "issuer": "Certiport (Pearson)",
+      "date": "Dec 2025"
+    }
+  ],
+  "skills": [
+    {
+      "label": "AI & Video",
+      "items": "Google Flow / Veo, Nano Banana, ElevenLabs, CapCut, prompting, short-form editing, animated captions"
+    },
+    {
+      "label": "Design",
+      "items": "Canva, Figma, social media graphics, product visuals, infographics, form and UI layouts"
+    },
+    {
+      "label": "Development",
+      "items": "Python, Django, JavaScript, React, HTML, CSS, Tailwind CSS, SQL / SQLite, Java, C++"
+    },
+    {
+      "label": "Tools & Testing",
+      "items": "Git & GitHub, Vite, Selenium IDE, Postman, unit testing"
+    },
+    {
+      "label": "Languages",
+      "items": "English (C1 Advanced, OnlineJobs.ph English test), Filipino"
+    }
+  ]
+}
